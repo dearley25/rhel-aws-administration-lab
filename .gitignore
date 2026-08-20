@@ -1,0 +1,13 @@
+# Never commit private keys or credentials
+*.pem
+*.key
+*.ppk
+.env
+.aws/
+credentials
+credentials.*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
